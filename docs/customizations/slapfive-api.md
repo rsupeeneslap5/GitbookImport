@@ -687,11 +687,15 @@ Logic for associating Member with Company:
 "avatarImageUrl":"https://www.anyimageurl.com",
 "activityTypesWillingToDo": [
       "Speak with an industry analyst", "Take a Reference call", "Network with peers"
-   ]
+   ]                         // add these Activity Types to the ATWD
 "activityTypesWillingToDoWithLimits": [
       {"name": "Take a Reference Call", "limit": 3},
       {"name": "Case Study", "limit": 1}
    ],
+"activityTypesWillingToDoReplace": [
+      "Speak with an industry analyst", "Take a Reference call", "Network with peers"
+   ]                         // set ATWDs to only these Activity Types, remove the rest
+"activityTypesWillingToDoReplace": []                  // removes all ATWDs   
 "linkedInUrl":"https://www.linkedin.com/in/josephsmith/",
 "twitterHandle":"@joejoesmitty",
 "salesforceContactId":"4GH876JhG9765763",
