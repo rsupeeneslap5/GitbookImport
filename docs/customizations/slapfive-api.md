@@ -486,9 +486,12 @@ Required for creating a new Story: \
 "transcript":"This is sentences of text.",
 "permission":"",
 "reviewStatus":"Released",
-"source":"Customer inteview",
-"sourceUrl":"",
-"tags":"Qualification",
+"source":"Customer interview",
+"sourceUrl":"https://slapfive.slapfive.com/sdfsdf",
+"tags": [
+            "Qualification",
+            "Tag 2"
+        ],    
 "language":"English",
 "aiPublishEnabled": true,
 "aiPublishedAt": "2026-11-30T18:34:51.676+00:00",
