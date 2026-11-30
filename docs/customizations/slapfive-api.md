@@ -473,8 +473,7 @@ Required for creating a new Story: \
 \
 **Sample JSON request data:**
 
-```
-{
+<pre><code>{
 "id":"cjy4vfgam01eq8357xg44ihd3",
 "customerId":"cjy4vfgam01eo0197xg4uihd3",
 "customerEmail":"customer@company.com",
@@ -490,17 +489,22 @@ Required for creating a new Story: \
 "source":"Customer inteview",
 "sourceUrl":"",
 "tags":"Qualification",
-"language":"true",
-"aiPublishEnabled":"true",
-"aiSummary": "AI Summary",
+"language":"English",
+"aiPublishEnabled": true,
+"aiPublishedAt": "2026-11-30T18:34:51.676+00:00",
+"aiSummary": "AI Summary text",
 "aiTopics": [
             "Topic 1",
             "Topic 2"
         ],
+<strong>"journeyQuestionIds": [
+</strong>            "CV01.04",
+            "CV02.04"
+        ],
 "capturedByUserId":"cjy4vfgam01eo0197xg4uihd3",
 "capturedByUserEmail":"user@company.com",
-"capturedDate":"2021-10-24",
-"nextReviewDate":"2027-06-12 12:00:00",
+"capturedDate":"2026-11-23T00:00:00.000000+00:00",
+"nextReviewDate":"2027-11-23T00:00:00.000000+00:00",
 "dynamicFields": {
       "fieldName1": "value",
       "fieldName2":"value",
@@ -528,7 +532,7 @@ Required for creating a new Story: \
     "companyAttachment_id": "cmhdx4r1d00th0os6coae28i5"
     }
 }
-```
+</code></pre>
 
 **Sample JSON output:**
 
