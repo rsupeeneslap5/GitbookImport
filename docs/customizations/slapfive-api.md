@@ -1735,15 +1735,26 @@ URL: https://your\_company.slapfive.com/api/api/pageViews/delete
 
 ### Surveys & Prompts
 
-#### Get a Survey and its Responses by ID
+#### Get all Survey/Prompt Invitations & Responses
 
 Method: GET\
-URL: https://your\_company.slapfive.com/api/api/sentSurvey/\<id>
+URL: https://your\_company.slapfive.com/api/api/promptIInvitation/
 
-#### Get a Survey's Responses by ID
+#### Get all Survey/Prompt Invitations & Responses by Status
 
 Method: GET\
-URL: https://your\_company.slapfive.com/api/api/sentSurvey/\<id>/responses
+URL: https://your\_company.slapfive.com/api/api/promptIInvitation/?status=completed,declined
+
+Optional Parameters: any combination of comma-separated status values:
+
+```
+status=sent,accessed,in_progress,completed,abandoned,declined
+```
+
+#### Get a specific Survey/Prompt Invitation & Response by InvitationID, SurveyID, or PromptID
+
+Method: GET\
+URL: https://your\_company.slapfive.com/api/api/promptInvitation/\<id>
 
 #### Get all Prompts
 
@@ -1806,23 +1817,6 @@ body:&#x20;
 'webhook_url': the URL that was subscribed
 }
 ```
-
-#### Get all Sent Prompts and Responses
-
-Method: GET\
-URL: https://your\_company.slapfive.com/api/api/sent-prompts/
-
-#### Get a specific Sent Prompt and Response by ID
-
-Method: GET\
-URL: https://your\_company.slapfive.com/api/api/sent-prompts/\<id>
-
-#### Get a specific Sent Survey and Response with each Sent Prompt and Response from the Survey by ID
-
-\<id> = response\_group\_id
-
-Method: GET\
-URL: https://your\_company.slapfive.com/api/api/sent-prompts/\<id>
 
 ***
 
