@@ -1743,7 +1743,7 @@ URL: https://your\_company.slapfive.com/api/api/promptIInvitation/
 #### Get all Survey/Prompt Invitations & Responses by Status
 
 Method: GET\
-URL: https://your\_company.slapfive.com/api/api/promptIInvitation/?status=completed,declined
+URL: https://your\_company.slapfive.com/api/api/promptInvitation/?status=completed,declined
 
 Optional Parameters: any combination of comma-separated status values:
 
