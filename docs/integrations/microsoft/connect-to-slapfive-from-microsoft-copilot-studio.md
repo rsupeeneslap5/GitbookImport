@@ -39,7 +39,7 @@ Replace {tenant} with your SlapFive tenant subdomain. Use the tenant-specific UR
 
 1\. Configure SlapFive
 
-* [ ] In SlapFive, open Settings → Integrations / AI settings → MCP connector.
+* [ ] In SlapFive, go to **Client Settings → AI settings → MCP connector**.
 * [ ] Select Organization-wide (API key), choose the organization role that should govern access, and save.
 * [ ] Select Generate API key. Copy the key and store it securely. If a key already exists, use Reveal API key to retrieve it.
 
