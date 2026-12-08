@@ -216,6 +216,8 @@
   * [Connect to Slack](integrations/slack/connect-to-slack.md)
   * [Install and Connect to Workbot for Slack](integrations/slack/install-and-connect-to-workbot-for-slack.md)
   * [Post a message to a Slack Channel or User](integrations/slack/post-a-message-to-a-slack-channel-or-user.md)
+* [Snowflake](integrations/snowflake/README.md)
+  * [Connect to Snowflake](integrations/snowflake/connect-to-snowflake.md)
 * [Totango](integrations/totango/README.md)
   * [Connect to Totango](integrations/totango/connect-to-totango.md)
 * [TrustRadius](integrations/trustradius/README.md)
