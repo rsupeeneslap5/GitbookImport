@@ -337,6 +337,7 @@ storyIds: passing storyIds will remove all currently attached Stories from the B
 "ctaLink":"https://sandbox.com/demo",
 "ctaLinkText":"Sign up for a demo",
 "ctaImageUrl":"https://www.anyimageurl.com",
+"allow_access_via_mcp":true,
 "tags":"Large, Medium",
 "activityTypeOnView_id":"cjy4vfgam01eq8357xg4uihd3",
 "howToUse":"This is a sentence or two of text.",
@@ -493,6 +494,7 @@ Required for creating a new Story: \
             "Tag 2"
         ],    
 "language":"English",
+"allow_access_via_mcp":true,
 "aiPublishEnabled": true,
 "aiPublishedAt": "2026-11-30T18:34:51.676+00:00",
 "aiSummary": "AI Summary text",
@@ -710,6 +712,7 @@ Logic for associating Member with Company:
 "trustedContacts":"joesmith@abc.com, bettyjones@xyz.com",
 "activeStatus":"Active",
 "inviteStatus":"Member",
+"allow_access_via_mcp":true,
 "engagementNote":"This text is added to the bottom of the Engagement Note field",
 "engagementNoteReplace":"This text replaces what is in the engagementNote field.",
 "nominatedBy":"Fred Johnson",
@@ -903,6 +906,7 @@ Required for updating the Company's salesforceAccountId: id, new salesforceAccou
 "engagementNotesReplace": "This text replaces whatever is in the Engagement Notes field",
 "activeStatus": "Active",
 "programStatus": "Member",
+"allow_access_via_mcp":true,
 "trustedContacts": "joesmith@abc.com, bettyjones@xyz.com",
 "anonymizedName": "",
 "permissions": [
