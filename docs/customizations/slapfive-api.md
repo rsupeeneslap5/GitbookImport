@@ -1615,6 +1615,28 @@ Required Body Parameters: the object "entities" with name/value pairs in which t
 }
 ```
 
+#### Create or update Campaign Items in Bulk
+
+Method: POST\
+URL: https://your\_company.slapfive.com/api/api/campaigns/\<campaignId>/items/bulk\
+Required URL Parameter: campaignId\
+Required Body Parameters: the object "entities" with name/value pairs in which the name is the Campaign Column Header.
+
+<table data-header-hidden><thead><tr><th width="140.7777099609375">Parameter</th><th width="121.7777099609375">Type</th><th width="101.22216796875"></th><th></th></tr></thead><tbody><tr><td>Parameter</td><td>Type</td><td>Required</td><td>Description</td></tr><tr><td><code>id</code></td><td>string</td><td>Yes</td><td>Campaign ID.</td></tr><tr><td><code>batchSize</code></td><td>integer, 1–100</td><td>No</td><td>Items the server processes per internal chunk. Default 25. Results are the same for any value.</td></tr><tr><td><code>matchBy</code></td><td>string</td><td>No</td><td>Comma-separated campaign column labels used as the upsert key when an item has no <code>id</code>, for example <code>Member</code> or <code>Member,Company</code>. Labels must match exactly, including case. See Matching and upserts.</td></tr></tbody></table>
+
+**Sample JSON request data:**
+
+```
+{
+    "id": "cmklm6ojn0c5a0oqzctvu3vtg",
+    "entities": {
+      "Advocate Name": "habington@pepsico.com",
+      "Assigned To": "jeff@slapfive.com",
+      "Comments": "this is another note"
+  }
+}
+```
+
 ***
 
 ### Content Shares
