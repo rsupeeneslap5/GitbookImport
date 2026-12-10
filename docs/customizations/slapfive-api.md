@@ -1622,20 +1622,26 @@ URL: https://your\_company.slapfive.com/api/api/campaigns/\<campaignId>/items/bu
 Required URL Parameter: campaignId\
 Required Body Parameters: the object "entities" with name/value pairs in which the name is the Campaign Column Header.
 
-<table data-header-hidden><thead><tr><th width="140.7777099609375">Parameter</th><th width="121.7777099609375">Type</th><th width="101.22216796875"></th><th></th></tr></thead><tbody><tr><td>Parameter</td><td>Type</td><td>Required</td><td>Description</td></tr><tr><td><code>id</code></td><td>string</td><td>Yes</td><td>Campaign ID.</td></tr><tr><td><code>batchSize</code></td><td>integer, 1–100</td><td>No</td><td>Items the server processes per internal chunk. Default 25. Results are the same for any value.</td></tr><tr><td><code>matchBy</code></td><td>string</td><td>No</td><td>Comma-separated campaign column labels used as the upsert key when an item has no <code>id</code>, for example <code>Member</code> or <code>Member,Company</code>. Labels must match exactly, including case. See Matching and upserts.</td></tr></tbody></table>
+**URL Parameters:**
+
+<table data-header-hidden><thead><tr><th width="140.7777099609375">Parameter</th><th width="121.7777099609375">Type</th><th width="101.22216796875"></th><th></th></tr></thead><tbody><tr><td>Parameter</td><td>Type</td><td>Required</td><td>Description</td></tr><tr><td><code>id</code></td><td>string</td><td>Yes</td><td>Campaign ID</td></tr><tr><td><code>batchSize</code></td><td>integer, <br>1–100</td><td>No</td><td>Items the server processes per internal chunk. Default 25. Results are the same for any value.</td></tr><tr><td><code>matchBy</code></td><td>string</td><td>No</td><td>Comma-separated campaign column labels used as the upsert key when an item has no <code>id</code>, for example <code>Member</code> or <code>Member,Company</code>. Labels must match exactly, including case.</td></tr></tbody></table>
 
 **Sample JSON request data:**
 
 ```
-{
-    "id": "cmklm6ojn0c5a0oqzctvu3vtg",
-    "entities": {
-      "Advocate Name": "habington@pepsico.com",
-      "Assigned To": "jeff@slapfive.com",
-      "Comments": "this is another note"
-  }
-}
+[
+  { "entities": { "Member": "jane@acme.com", "Company": "Acme Corp", "Status": "Invited" } },
+  { "entities": { "Member": "sam@globex.com", "Company": "Globex Inc" } }
+]
 ```
+
+**Response:**
+
+A request that passes the checks under Request errors returns `200` with one result per item, in the order sent.
+
+<table data-header-hidden><thead><tr><th width="148.6666259765625"></th><th width="171.6666259765625"></th><th></th></tr></thead><tbody><tr><td>Field</td><td>Type</td><td>Description</td></tr><tr><td><code>index</code></td><td>integer</td><td>Position of the item in the request array, starting at 0.</td></tr><tr><td><code>id</code></td><td>string or null</td><td>ID of the inserted or updated item. On failure, the <code>id</code> you sent, or <code>null</code>.</td></tr><tr><td><code>success</code></td><td>string or <code>false</code></td><td><code>"inserted"</code> or <code>"updated"</code>, or <code>false</code> if the item failed.</td></tr><tr><td><code>error</code></td><td>string</td><td>Only on failures. The reason the item failed.</td></tr></tbody></table>
+
+A `200` doesn't mean every item succeeded. Check each result's `success`.
 
 ***
 
