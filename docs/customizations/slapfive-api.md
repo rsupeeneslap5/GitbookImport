@@ -1600,7 +1600,7 @@ If a Campaign Item record exists for the id provided, it updates that record, ot
 Method: POST\
 URL: https://your\_company.slapfive.com/api/api/campaigns/\<campaignId>/items/\
 Required URL Parameter: campaignId\
-Required Body Parameters: the object "entities" with name/value pairs in which the name is the Campaign Column Header.
+Required Body Parameters: the object "entities" with name/value pairs in which the name is the Campaign Column Label.
 
 **Sample JSON request data:**
 
@@ -1620,18 +1620,37 @@ Required Body Parameters: the object "entities" with name/value pairs in which t
 Method: POST\
 URL: https://your\_company.slapfive.com/api/api/campaigns/\<campaignId>/items/bulk\
 Required URL Parameter: campaignId\
-Required Body Parameters: the object "entities" with name/value pairs in which the name is the Campaign Column Header.
+Required Body Parameters: the object "entities" with name/value pairs in which the name is the Campaign Column Label.
+
+**To get Campaign Column Labels to use as entities:**
+
+```
+ GET https://your_company.slapfive.com/api/api/campaigns/<campaignId>/bucket-configs
+```
 
 **URL Parameters:**
 
-<table data-header-hidden><thead><tr><th width="140.7777099609375">Parameter</th><th width="121.7777099609375">Type</th><th width="101.22216796875"></th><th></th></tr></thead><tbody><tr><td>Parameter</td><td>Type</td><td>Required</td><td>Description</td></tr><tr><td><code>id</code></td><td>string</td><td>Yes</td><td>Campaign ID</td></tr><tr><td><code>batchSize</code></td><td>integer, <br>1–100</td><td>No</td><td>Items the server processes per internal chunk. Default 25. Results are the same for any value.</td></tr><tr><td><code>matchBy</code></td><td>string</td><td>No</td><td>Comma-separated campaign column labels used as the upsert key when an item has no <code>id</code>, for example <code>Member</code> or <code>Member,Company</code>. Labels must match exactly, including case.</td></tr></tbody></table>
+<table data-header-hidden><thead><tr><th width="140.7777099609375">Parameter</th><th width="121.7777099609375">Type</th><th width="101.22216796875"></th><th></th></tr></thead><tbody><tr><td>Parameter</td><td>Type</td><td>Required</td><td>Description</td></tr><tr><td><code>id</code></td><td>string</td><td>Yes</td><td>Campaign ID</td></tr><tr><td><code>batchSize</code></td><td>integer, <br>1–100</td><td>No</td><td>Items the server processes per internal chunk. Default 25. Results are the same for any value.</td></tr><tr><td><code>matchBy</code></td><td>string</td><td>No</td><td>Comma-separated Campaign Column Labels used as the upsert key when an item has no <code>id</code>, for example <code>Member</code> or <code>Member,Company</code>. Labels must match exactly, including case.</td></tr></tbody></table>
 
 **Sample JSON request data:**
 
 ```
 [
-  { "entities": { "Member": "jane@acme.com", "Company": "Acme Corp", "Status": "Invited" } },
-  { "entities": { "Member": "sam@globex.com", "Company": "Globex Inc" } }
+  {
+    "id": "clx1a2b3c0001abcd1234efgh",          // if updating existing Campaign Item
+    "entities": {
+      "Member": "jane@acme.com",
+      "Company": "Acme Corp",
+      "Status": "Invited"
+    }
+  },
+  {
+    "id": "clx1a2b3c0002abcd1234efgh",
+    "entities": {
+      "Member": "sam@globex.com",
+      "Company": "Globex Inc"
+    }
+  }
 ]
 ```
 
