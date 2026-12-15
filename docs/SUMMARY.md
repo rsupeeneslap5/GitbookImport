@@ -69,6 +69,8 @@
   * [Network Architecture Diagram](getting-started/network-architecture-diagram.md)
   * [How SlapFive uses Workato](getting-started/how-slapfive-uses-workato.md)
   * [Revenue Influence](getting-started/revenue-influence.md)
+  * [MCP Server](getting-started/mcp-server/README.md)
+    * [MCP Server FAQ](getting-started/mcp-server/mcp-server-faq.md)
   * [UpHigh AEO Configuration and Customization](getting-started/uphigh-aeo-configuration-and-customization.md)
   * [Release Notes](getting-started/release-notes/README.md)
     * [2026](getting-started/release-notes/2026.md)
