@@ -1956,6 +1956,8 @@ URL: https://your\_company.slapfive.com/api/api/opportunities/\
 }
 ```
 
+***
+
 ### Influence Events & Activities
 
 #### Get all Influence Events
@@ -1968,6 +1970,35 @@ URL: https://your\_company.slapfive.com/api/api/influence-events/
 Method: GET\
 URL: https://your\_company.slapfive.com/api/api/influence-events/\<id>
 
+#### Webhook for New or Changed Influence Events
+
+**Subscribe:**
+
+Method: POST\
+URL: https://slapfive.slapfive.com/api/webhooks/subscribe
+
+body:&#x20;
+
+```
+{
+'webhook_url': the URL that the webhook calls when an Opportunity is created or changed
+'webhook_id': 'influenceEvent'
+}
+```
+
+**Unsubscribe:**
+
+Method: POST\
+URL: https://slapfive.slapfive.com/api/webhooks/unsubscribe
+
+body:&#x20;
+
+```
+{
+'webhook_url': the URL that was subscribed
+}
+```
+
 #### Get all Influence Activities
 
 Method: GET\
@@ -1977,6 +2008,37 @@ URL: https://your\_company.slapfive.com/api/api/influence-activities/
 
 Method: GET\
 URL: https://your\_company.slapfive.com/api/api/influence-activities/\<id>
+
+#### Webhook for New or Changed Influence Activity
+
+**Subscribe:**
+
+Method: POST\
+URL: https://slapfive.slapfive.com/api/webhooks/subscribe
+
+body:&#x20;
+
+```
+{
+'webhook_url': the URL that the webhook calls when an Opportunity is created or changed
+'webhook_id': 'influenceActivity'
+}
+```
+
+**Unsubscribe:**
+
+Method: POST\
+URL: https://slapfive.slapfive.com/api/webhooks/unsubscribe
+
+body:&#x20;
+
+```
+{
+'webhook_url': the URL that was subscribed
+}
+```
+
+***
 
 ### Client Settings
 
